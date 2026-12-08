@@ -4,8 +4,7 @@
 [![rank](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/Wwwxxxyy166/viral-ai-jokes-one-liner/rank.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 [![reward](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/Wwwxxxyy166/viral-ai-jokes-one-liner/reward.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 
-Entry for the make.fun bounty
-[Viral AI One-Line Jokes](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee).
+This is my entry for the [Viral AI One-Line Jokes](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee) bounty on make.fun.
 
 ## The line
 
@@ -13,10 +12,7 @@ Entry for the make.fun bounty
 
 ## What this program does
 
-`main.py` writes exactly that one line to `/output/entry.txt` — nothing
-else, no trailing newline. It makes no network requests, reads no other
-files, and uses no environment secrets. The output is fully deterministic:
-every run produces the same 82-character file, byte for byte.
+Running `main.py` writes exactly that one line to `/output/entry.txt`, with no trailing newline. It makes no network calls, reads no other files, and is fully deterministic — every run produces the identical 82-character file.
 
 ## How to run
 
@@ -27,4 +23,4 @@ python3 -P -s main.py
 ## Files
 
 - `main.py` — the entry program
-- `LICENSE` — MIT
+- `LICENSE` — MIT license
